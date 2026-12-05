@@ -24,7 +24,7 @@
 
 ## 📈 Current Focus
 
-- Practising Python and NumPy
+- Practising Python , Pandas and NumPy
 - Building beginner-friendly projects
 - Strengthening problem-solving skills
 
