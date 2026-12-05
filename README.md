@@ -19,6 +19,7 @@
 
 - [Python Practice](https://github.com/sanuraj1254/Python)
 - [NumPy](https://github.com/sanuraj1254/numpy)
+- [Pandas](https://github.com/sanuraj1254/pandas)
 - [C Programming](https://github.com/sanuraj1254/C-Programming)
 
 ## 📈 Current Focus
