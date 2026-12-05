@@ -2,7 +2,7 @@
 
 🎓 BTech Student in Artificial Intelligence & Data Science
 
-💻 Currently learning Python and NumPy.
+💻 Currently learning Python , NumPy and Pandas.
 
 🌱 Improving my programming fundamentals, problem-solving skills, and project development.
 
