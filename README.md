@@ -11,8 +11,8 @@
 ## 🛠️ Skills I'm Learning
 
 - Python
-- C Programming
 - NumPy
+- Pandas
 - Git and GitHub
 
 ## 📂 My Repositories
