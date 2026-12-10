@@ -24,7 +24,7 @@
 
 ## 📈 Current Focus
 
-- Practising Python , Pandas and NumPy
+- Practising Python , Pandas , Matplotlib/Seaborn and NumPy
 - Building beginner-friendly projects
 - Strengthening problem-solving skills
 
