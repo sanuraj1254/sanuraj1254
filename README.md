@@ -13,7 +13,7 @@
 - Python
 - NumPy
 - Pandas
-- Matplotlib
+- Data Visualization (Matplotlib-Seaborn)
 - Git and GitHub
 
 ## 📂 My Repositories
@@ -22,6 +22,7 @@
 - [NumPy](https://github.com/sanuraj1254/numpy)
 - [Pandas](https://github.com/sanuraj1254/pandas)
 - [C Programming](https://github.com/sanuraj1254/C-Programming)
+- [Data_Visualization](https://github.com/sanuraj1254/Data_Visualization)
 
 ## 📈 Current Focus
 
