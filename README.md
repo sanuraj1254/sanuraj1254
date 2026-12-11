@@ -13,6 +13,7 @@
 - Python
 - NumPy
 - Pandas
+- Matplotlib
 - Git and GitHub
 
 ## 📂 My Repositories
