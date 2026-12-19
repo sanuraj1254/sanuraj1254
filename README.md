@@ -6,7 +6,7 @@
 
 🌱 Improving my programming fundamentals, problem-solving skills, and project development.
 
-🎯 My goal is to build practical projects and prepare for campus placements while exploring AI and 
+🎯 My goal is to build practical projects and prepare for campus placements while exploring AI and Data Science.
 
 ## 🛠️ Skills I'm Learning
 
