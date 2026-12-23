@@ -1,6 +1,6 @@
-# Hi, I'm Sanu Raj 👋
+ # Hi, I'm Sanu Raj 👋
 
-🎓 BTech Student in Artificial Intelligence & Data Science (AI&DS)
+🎓 BTech Student in Artificial Intelligence & Data Science (AI & DS)
 
 💻 Currently learning Python , NumPy Pandas , Matplotlib and Seaborn.
 
