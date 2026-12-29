@@ -14,7 +14,7 @@
 - NumPy
 - Pandas
 - Data Visualization (Matplotlib-Seaborn)
-- Git and GitHub
+- Git and GitHub                                                                                                    
 
 ## 📂 My Repositories
 
